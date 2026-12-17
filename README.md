@@ -1,9 +1,9 @@
-# Isadora Lima 👩🏻‍💻
+# Isadora Ramos 👩🏻‍💻
 **`Desenvolvedora Front-End`**
 
-Me chamo Isadora Lima, tenho 25 anos e moro em Santa Catarina. Sou estudante de Análise e Desenvolvimento de Sistemas na Católica SC. Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia. Tenho paixão por aprender e aplicar esses conhecimentos para criar soluções inovadoras.
+Me chamo Isadora Lima, tenho 27 anos e moro em Santa Catarina. Sou formada em Análise e Desenvolvimento de Sistemas na Católica SC. Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia. Tenho paixão por aprender e aplicar esses conhecimentos para criar soluções inovadoras.
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isadora-lima-851b11206/)
+[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isadora-ramos-851b11206/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yakultis_/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:isadora.baudelaire@gmail.com)
 
